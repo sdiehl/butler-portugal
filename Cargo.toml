@@ -25,7 +25,7 @@ rust-version = "1.97"
 description = "A Rust library implementing the Butler-Portugal algorithm for tensor canonicalization"
 
 [dependencies]
-itertools = "0.15.0"
+itertools = "0.16.0"
 rayon = { version = "1", optional = true }
 
 [features]
