@@ -93,4 +93,6 @@ butler-portugal = { git = "https://github.com/sdiehl/butler-portugal", tag = "v0
 
 ## License
 
+Copyright (c) 2018-2026 Stephen Diehl.
+
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
